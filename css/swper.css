@@ -1,0 +1,71 @@
+			.swper {
+				position: relative;
+				margin: 0 auto;
+				width: 1226px;
+				height: 460px;
+				background-image: url(../img/smartphone.jpg);
+				background-size: contain;
+				background-position: center;
+				background-repeat: no-repeat;
+			}
+
+			.swper .swper-text {
+				float: left;
+				width: 234px;
+				height: 460px;
+				background-color: rgba(255, 255, 255, 0.4);
+			}
+
+			.swper .swper-text .text-item {
+				width: 234px;
+				height: 42px;
+
+			}
+
+			.swper .swper-text .text-item.text-item1 {
+				margin-top: 20px;
+			}
+
+			.swper .text-item a {
+				display: block;
+				width: 200px;
+				height: 42px;
+				line-height: 42px;
+				padding-left: 34px;
+				color: black;
+				font-size: 14px;
+			}
+
+			.swper .text-item:hover a {
+				background-color: #FE6700;
+			}
+
+			.swper .text-item a span {
+				float: right;
+				margin-right: 34px;
+			}
+
+			.swper .dots {
+				position: absolute;
+				right: 50px;
+				bottom: 30px;
+			}
+
+			.swper .dots .dot {
+				float: left;
+				margin: 0 6px;
+			}
+
+			.swper .dots .dot a {
+				display: inline-block;
+				width: 8px;
+				height: 8px;
+				background-color: black;
+				border-radius: 50%;
+				border: 3px gray solid;
+			}
+
+			.swper .dots .dot:hover a {
+				background-color: white;
+				border-color: black;
+			}

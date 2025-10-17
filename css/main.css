@@ -1,0 +1,197 @@
+/* タグのデフォルトスタイルをセット*/
+* {
+	margin: 0;
+	padding: 0;
+}
+
+ul,ol {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+}
+
+/* トップナビゲーションのスタイル  */
+.top-bar {
+	width: 100%;
+	height: 40px;
+	background-color: #333;
+}
+
+/* 子孫セレクター */
+.top-bar .top-bar-center {
+	margin: 0 auto;
+	width: 1226px;
+	height: 40px;
+	line-height: 40px;
+}
+
+.top-bar .text a,
+.top-bar .text span {
+	float: left;
+	color: #b0b0b0;
+	font-size: 12px;
+}
+
+.top-bar .text span {
+	margin: 0 8px;
+	opacity: 0.3;
+}
+
+.top-bar .text a:hover {
+	color: white;
+}
+
+.top-bar .text-left {
+	float: left;
+}
+
+.top-bar .text-right {
+	float: right;
+}
+
+
+/* ヘッダーナビゲーション */
+.header-bar {
+	overflow: hidden;
+	margin: 0 auto;
+	width: 1226px;
+	height: 100px;
+	background-color: white;
+	font-size: 16px;
+
+}
+
+.header-bar .text-items {
+	float: left;
+}
+
+.header-bar .text-items .item {
+	float: left;
+	margin: 0 10px;
+}
+
+.header-bar .item a {
+	margin-top: 20px;
+	display: block;
+	height: 60px;
+	line-height: 60px;
+	color: #000;
+}
+
+.header-bar .search {
+	margin-top: 25px;
+	float: right;
+	width: 296px;
+	height: 48px;
+	border: 1px gray solid;
+}
+
+.header-bar .search input {
+	width: 243px;
+	height: 48px;
+	border: none;
+	/* 要素のアウトラインを設定*/
+	outline: none;
+	/* インデント */
+	text-indent: 1em;
+	float: left
+}
+
+/* 右側メニュー */
+.service {
+	position: fixed;
+	top: 180px;
+	right: 0px;
+	width: 84px;
+	height: 557px;
+}
+
+.service .item {
+	float: left;
+	width: 82px;
+	height: 90px;
+	border: 1px #F4F4F4 solid;
+}
+
+.service .item.item1,
+.service .item.item2,
+.service .item.item3,
+.service .item.item4 {
+	border-bottom: none;
+}
+
+
+.service .item span {
+	display: block;
+	margin: 16px auto;
+	width: 30px;
+	height: 30px;
+	background-size: 100%;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+
+.service .item1 span {
+	background-image: url(../img/coupon.png);
+}
+
+.service .item2 span {
+	background-image: url(../img/mypage.png);
+}
+
+.service .item3 span {
+	background-image: url(../img/support.png);
+}
+
+
+.service .item .erweima {
+	display: none;
+	position: relative;
+	right: 130px;
+	top: -82px;
+	width: 130px;
+	height: 172px;
+}
+
+.service .item.item.item1:hover .erweima {
+	display: block;
+}
+
+.service .item .erweima img {
+	margin: 15px 15px 12px;
+	width: 100px;
+	height: 100px;
+}
+
+.service .item .erweima p {
+	margin: 0 auto;
+	width: 70px;
+	text-align: center;
+}
+
+
+.service .item p {
+	text-align: center;
+	font-size: 14px;
+}
+
+.service .item:hover p.text {
+	color: #FE6700;
+}
+
+/* セレクタの優先順位 */
+.service .item.item-top {
+	margin-top: 12px;
+}
+
+.swper-text .text-item.active a {
+	background-color: #FE6700;
+}
+
+.dots .dot.active a {
+	background-color: white;
+	border-color: black;
+}
